@@ -1,0 +1,3 @@
+Font: BpmfGen (But Ko)
+https://github.com/ButTaiwan/bpmfvs
+Licensed under SIL Open Font License 1.1
